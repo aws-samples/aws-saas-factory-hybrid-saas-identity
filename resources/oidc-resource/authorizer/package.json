@@ -9,7 +9,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "axios": "^0.21.2",
+    "axios": "^0.36.0",
     "jsonwebtoken": "^9.0.0",
     "jwk-to-pem": "^2.0.4"
   }
